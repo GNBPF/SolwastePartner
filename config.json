@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "title": "Ubiki Global Partnership Portal"
+  },
+  "core": {
+    "brandName": "Ubiki Global",
+    "logoText": "Ubiki"
+  },
+  "partner": {
+    "name": "Ubiki Global",
+    "slug": "ubiki",
+    "partnershipType": "Strategic Distribution Partner",
+    "contact": "sales@ubiki.co"
+  },
+  "theme": {
+    "primaryColor": "#00E676",
+    "secondaryColor": "#F0F2F5",
+    "fontFamily": "Montserrat",
+    "borderRadius": "24px"
+  },
+  "navigation": {
+    "links": ["Technology", "Impact", "Specs", "Contact"],
+    "portalButton": "Partner Portal"
+  },
+  "hero": {
+    "badge": "LIVE MILESTONE: January 15, 2026",
+    "titleLine1": "ENGINEERING THE",
+    "titleLine2": "FUTURE OF RESOURCES.",
+    "description": "Deploying advanced organic waste valorization systems for Hotels, Corporate Campuses, Gated Communities, and Industries. Turning liability into utility.",
+    "primaryCta": "Deploy Now",
+    "secondaryCta": "View Applications"
+  },
+  "flaunt": {
+    "tag": "PROOF OF SCALE",
+    "headline": "Trusted by the Most Critical Sectors",
+    "content": "From luxury hotel chains to high-compliance hospitals, our systems are engineered to handle any feed type. Recently selected as the exclusive partner for a National Hospital Chain—proving that if we can handle bio-medical risk, we can handle your cafeteria waste effortlessly.",
+    "pride_statement": "We don't just manage waste. We engineer circular economies for cities, societies, and industries.",
+    "stats": [
+      { "label": "Volume Reduction", "value": 95, "suffix": "%" },
+      { "label": "Sectors Served", "value": 12, "suffix": "+" }
+    ],
+    "machineStatus": {
+        "title": "System Active",
+        "subtitle": "Processing Multi-Feed Telemetry"
+    }
+  },
+  "features": [
+    { "icon": "ShieldCheck", "title": "Universal Feed Capability", "desc": "Designed to handle tough inputs: fibrous vegetable waste, post-consumer cooked food, and horticultural trimmings." },
+    { "icon": "Zap", "title": "Zero-Odor Engineering", "desc": "Aerobic digestion technology with negative pressure systems suitable for basements and premium lobbies." },
+    { "icon": "Cpu", "title": "Smart Building Ready", "desc": "Integrates directly with BMS (Building Management Systems) for LEED and ESG reporting." }
+  ],
+  "products": {
+    "title": "The Fleet",
+    "subtitle": "Precision engineering meets industrial scalability. Click on any unit to view technical specifications.",
+    "items": [
+      {
+        "id": "cybersoil",
+        "name": "CyberSoil™",
+        "segment": "Residential & VPs",
+        "description": "The sleek solution for luxury apartments and executive cabins. Solar Dehydration technology processes 2-10kg/day in total silence.",
+        "image": "/cybersoil.webp",
+        "specs": {
+            "Capacity": "2-10 kg/day",
+            "Power Consumption": "0.5 kWh/day",
+            "Dimensions": "Under-counter fit (Standard Dishwasher size)",
+            "Technology": "Solar Dehydration",
+            "Output": "Dry Sterile Biomass"
+        }
+      },
+      {
+        "id": "ecoloop",
+        "name": "EcoLoop™",
+        "segment": "Societies & Hotels",
+        "description": "The workhorse for Gated Communities and Resorts. Handles 50-1000kg/day with Zero-Maintenance filtration. No smells, no pests.",
+        "image": "/ecoloop.webp",
+        "specs": {
+            "Capacity": "50-1000 kg/day",
+            "Power Supply": "3 Phase / 415V",
+            "Material Construction": "SS 304 Grade (Medical Standard)",
+            "Filtration": "HEPA + Activated Carbon",
+            "Cycle Time": "24 Hours"
+        }
+      },
+      {
+        "id": "compogen",
+        "name": "CompoGen™",
+        "segment": "Industrial & Municipal",
+        "description": "The Enterprise Standard. 1.5+ Tons/day capacity. High-torque German motors designed for 24/7 industrial operation.",
+        "image": "/compogen.png",
+        "specs": {
+            "Capacity": "1.5 Ton - 50 Ton",
+            "Automation Level": "Fully PLC Controlled + Cloud BMS",
+            "Motor Type": "High-Torque German Geared Motors",
+            "Safety": "Emergency Stop + Overload Protection",
+            "Warranty": "5 Years Chassis Warranty"
+        }
+      }
+    ]
+  },
+  "footer": {
+    "ctaTitle": "Upgrade your infrastructure.",
+    "ctaButton": "Contact Ubiki Global",
+    "contactLabel": "Direct Line",
+    "bigText": "PURE UTILITY",
+    "copyright": "© 2026 Solwaste Systems Inc. x Ubiki Global",
+    "links": ["Privacy", "Terms", "Portal Login"]
+  }
+}
